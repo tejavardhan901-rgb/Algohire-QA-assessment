@@ -1,0 +1,11 @@
+OS: Windows 11 (64-bit)
+
+Browser and version: Google Chrome – Version 158.0.8127.9
+
+Device: Dell Latitude 7490, Intel Core i5
+
+Date/time and timezone: 05 December 2026, IST (UTC+05:30)
+
+Website URL: https://automationintesting.online
+
+API URL: https://restful-booker.herokuapp.com
