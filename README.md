@@ -1,6 +1,5 @@
-# Playwright bonus automation
+# Exploratory testing sessions
 
-Run from the repository root:
-`python -m pytest automation/tests -v`
+The assessment requires 3 time-boxed sessions of 45–60 minutes each. At least one must cover the admin area and at least one must use browser developer tools to inspect API calls and compare UI with API responses.
 
-The three smoke tests are starter automation. Confirm the live page labels/locators and adjust based on browser inspection. Do not claim they pass until run in your environment. The assessment asks for readable automation, stable locators, meaningful assertions and a short README.
+For each session, complete the matching template. Use a heuristic such as SFDIPOT, tours, boundary testing or state-based testing. Record what you actually tried, saw, what surprised you, questions raised, coverage and consciously skipped areas. Do not fill observations from assumptions.
